@@ -1,0 +1,56 @@
+[
+    {
+        "id": "68cdbef339836",
+        "title": "Site fora do ar por tempo indeterminado",
+        "content": "<p>avisaremos quando o site voltar a funcionar em nossas redes sociais e no grupo do WhatsApp!<\/p>",
+        "excerpt": "Por conta de um problema técnico o site ficará fora do ar por algumas horas",
+        "category": "Geral",
+        "author": "Redação",
+        "featured": 1,
+        "images": [
+            {
+                "filename": "68cdbef337c20_1758314227.jpeg",
+                "original_name": "d327e776-1cdc-4787-a1d7-9718a26ac04f.jpeg",
+                "size": 31842,
+                "type": "image\/jpeg"
+            },
+            {
+                "filename": "68cdbef338976_1758314227.jpeg",
+                "original_name": "de245179-7e61-4230-86f2-db5cd3263975.jpeg",
+                "size": 28960,
+                "type": "image\/jpeg"
+            }
+        ],
+        "created_at": "2025-09-19 17:37:07",
+        "updated_at": "2025-09-19 17:37:07",
+        "views": 29,
+        "slug": "site-fora-do-ar-por-tempo-indeterminado"
+    },
+    {
+        "id": "68cdbee9ce578",
+        "title": "Site fora do ar por tempo indeterminado",
+        "content": "<p>avisaremos quando o site voltar a funcionar em nossas redes sociais e no grupo do WhatsApp!<\/p>",
+        "excerpt": "Por conta de um problema técnico o site ficará fora do ar por algumas horas",
+        "category": "Geral",
+        "author": "Redação",
+        "featured": 1,
+        "images": [
+            {
+                "filename": "68cdbee9cc326_1758314217.jpeg",
+                "original_name": "d327e776-1cdc-4787-a1d7-9718a26ac04f.jpeg",
+                "size": 31842,
+                "type": "image\/jpeg"
+            },
+            {
+                "filename": "68cdbee9cd9a8_1758314217.jpeg",
+                "original_name": "de245179-7e61-4230-86f2-db5cd3263975.jpeg",
+                "size": 28960,
+                "type": "image\/jpeg"
+            }
+        ],
+        "created_at": "2025-09-19 17:36:57",
+        "updated_at": "2025-09-19 17:36:57",
+        "views": 1,
+        "slug": "site-fora-do-ar-por-tempo-indeterminado"
+    }
+]

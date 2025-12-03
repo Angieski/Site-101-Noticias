@@ -1,0 +1,22 @@
+# Allow access to optimized images
+<FilesMatch "\.(jpg|jpeg)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Block access to other files
+<FilesMatch "\.(php|html|htm|js|css|txt|md|json|png|gif|webp)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# Enable caching for images
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 year"
+</IfModule>
+
+# Enable compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE image/jpeg
+</IfModule>

@@ -1,0 +1,11 @@
+# Allow access to image files only
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Block access to other files
+<FilesMatch "\.(php|html|htm|js|css|txt|md|json)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
